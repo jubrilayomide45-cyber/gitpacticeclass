@@ -1,0 +1,9 @@
+
+body div{
+    height: 200px;
+    overflow: auto;
+    width: 60%;
+}
+nav{
+    width: 60%;
+}
